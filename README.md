@@ -6,6 +6,15 @@ A strongly-typed RabbitMQ wrapper for .NET with built-in retry, dead-lettering, 
 dotnet add package PontiusTheBarbarian.DouglasMQ
 ```
 
+A library that only defines commands and events (shared with other services as a package) references
+`PontiusTheBarbarian.DouglasMQ.Abstractions` instead: `IMessage`, `IEvent`, `ICommand` and `[Message]`, with no other
+dependency. The services that publish or consume reference DouglasMQ, which depends on the abstractions at the same
+version.
+
+```
+dotnet add package PontiusTheBarbarian.DouglasMQ.Abstractions
+```
+
 ---
 
 ## Quick Start
