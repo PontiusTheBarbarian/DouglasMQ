@@ -9,6 +9,7 @@ using Cake.Common.IO;
 using Cake.Common.Tools.DotNet;
 using Cake.Common.Tools.DotNet.Build;
 using Cake.Common.Tools.DotNet.Clean;
+using Cake.Common.Tools.DotNet.NuGet.Push;
 using Cake.Common.Tools.DotNet.Pack;
 using Cake.Common.Tools.DotNet.Test;
 using Cake.Common.Tools.GitVersion;
@@ -197,11 +198,19 @@ public sealed class PublishTask : FrostingTask<BuildContext>
 	public override void Run(BuildContext context)
 	{
 		context.Information($"NuGet push of {context.Version?.PackageVersion} started.");
-		context.DotNetNuGetPush($"{context.ArtifactDirectory}/NuGet/*.nupkg", new()
+		var settings = new DotNetNuGetPushSettings
 		{
 			Source = BuildConstants.NuGetFeedUrl,
-			ApiKey = context.EnvironmentVariable(BuildConstants.NUGET_ACCESS_TOKEN)
-		});
+			ApiKey = context.EnvironmentVariable(BuildConstants.NUGET_ACCESS_TOKEN),
+
+			// Each package is pushed on its own, so a push can fail half way. Skipping a version already on the feed lets a
+			// re-run of the same commit push the rest rather than stop at the first one.
+			SkipDuplicate = true,
+		};
+
+		// The abstractions first: DouglasMQ depends on them, so it is never on the feed without them.
+		context.DotNetNuGetPush($"{context.ArtifactDirectory}/NuGet/PontiusTheBarbarian.DouglasMQ.Abstractions.*.nupkg", settings);
+		context.DotNetNuGetPush($"{context.ArtifactDirectory}/NuGet/*.nupkg", settings);
 		context.Information("NuGet push finished.");
 	}
 }
