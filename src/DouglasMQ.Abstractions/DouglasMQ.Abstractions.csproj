@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<IsPackable>true</IsPackable>
+		<Nullable>enable</Nullable>
+
+		<!-- XML docs shipped in the package for IntelliSense -->
+		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+		<!-- NuGet package identity. Released with DouglasMQ under the same version; DouglasMQ depends on it. -->
+		<PackageId>PontiusTheBarbarian.DouglasMQ.Abstractions</PackageId>
+		<Description>The message contracts of DouglasMQ (IMessage, IEvent, ICommand and [Message]), for a library of commands and events that needs nothing else.</Description>
+		<PackageTags>rabbitmq;amqp;messaging;contracts;dotnet</PackageTags>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageProjectUrl>https://github.com/PontiusTheBarbarian/DouglasMQ</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/PontiusTheBarbarian/DouglasMQ</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+
+		<!-- Source Link: lets NuGet consumers step through library source in their debugger -->
+		<PublishRepositoryUrl>true</PublishRepositoryUrl>
+		<EmbedUntrackedSources>true</EmbedUntrackedSources>
+		<IncludeSymbols>true</IncludeSymbols>
+		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
+	</PropertyGroup>
+
+	<!-- Include README in the NuGet package -->
+	<ItemGroup>
+		<None Include="..\..\README.md" Pack="true" PackagePath="\"/>
+	</ItemGroup>
+
+</Project>

@@ -516,8 +516,12 @@
           "Microsoft.Extensions.Diagnostics.HealthChecks": "[10.0.0, )",
           "Microsoft.Extensions.Hosting.Abstractions": "[10.0.0, )",
           "Microsoft.Extensions.Logging.Abstractions": "[10.0.0, )",
+          "PontiusTheBarbarian.DouglasMQ.Abstractions": "[1.0.0, )",
           "RabbitMQ.Client": "[7.2.1, )"
         }
+      },
+      "PontiusTheBarbarian.DouglasMQ.Abstractions": {
+        "type": "Project"
       }
     }
   }

@@ -4,12 +4,12 @@ namespace DouglasMQ
 {
 	/// <summary>
 	/// Declares where a message is published: the exchange and the routing key. Required on every
-	/// type passed to <see cref="IPublisher.PublishAsync{TEvent}"/> or <see cref="IPublisher.SendAsync{TCommand}"/>;
+	/// type passed to <c>IPublisher.PublishAsync</c> or <c>IPublisher.SendAsync</c>;
 	/// not needed for messages that are only consumed.
 	/// </summary>
 	/// <remarks>
 	/// The publisher does not declare the exchange. It must already exist (a consumer's
-	/// <see cref="HandlerAttribute"/> declares it at startup), otherwise the broker rejects the publish.
+	/// <c>[Handler]</c> declares it at startup), otherwise the broker rejects the publish.
 	/// </remarks>
 	/// <example>
 	/// <code>

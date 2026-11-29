@@ -64,6 +64,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "samples", "samples", "{5D20
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouglasMQ.Sample", "samples\DouglasMQ.Sample\DouglasMQ.Sample.csproj", "{6CC89C14-99B9-48A8-9DAC-01609B43961F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouglasMQ.Abstractions", "src\DouglasMQ.Abstractions\DouglasMQ.Abstractions.csproj", "{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -158,6 +160,18 @@ Global
 		{6CC89C14-99B9-48A8-9DAC-01609B43961F}.Release|x64.Build.0 = Release|Any CPU
 		{6CC89C14-99B9-48A8-9DAC-01609B43961F}.Release|x86.ActiveCfg = Release|Any CPU
 		{6CC89C14-99B9-48A8-9DAC-01609B43961F}.Release|x86.Build.0 = Release|Any CPU
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}.Debug|x64.Build.0 = Debug|Any CPU
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}.Debug|x86.Build.0 = Debug|Any CPU
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}.Release|x64.ActiveCfg = Release|Any CPU
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}.Release|x64.Build.0 = Release|Any CPU
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}.Release|x86.ActiveCfg = Release|Any CPU
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -172,6 +186,7 @@ Global
 		{8D4EBF8B-1CCD-49DD-99E4-D7CBAC2B8A5E} = {DAE39EE2-486D-4937-AD9A-EE07A7F6F414}
 		{43139F22-6F77-4909-A114-D1A317FF9625} = {1C710D75-39BA-49A7-A569-F54F25FEE803}
 		{6CC89C14-99B9-48A8-9DAC-01609B43961F} = {5D20AA90-6969-D8BD-9DCD-8634F4692FDA}
+		{ECF19F04-EC62-4D5D-A0BB-D8AFAC9B72F0} = {1CD61529-4408-44F0-9944-59D0BCE9FA87}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {939EF6F5-26CA-4CA1-804B-2E1A3BB56EB8}
